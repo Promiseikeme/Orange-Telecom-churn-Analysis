@@ -1,10 +1,13 @@
 # Orange-Telecom-churn-Analysis
-Overview
+**Overview**
+
 This project Analyzes customer churn behavior in a telecom company using Churn BigML dataset. The goal is identify key factors driving customers attrition and segment customers base on risk levels to support data driven retention strategies.
+
 **Objectives**
 
 Analyze the impact of customer service interactions on churn
 Identify high-risk customers segments based on plan subscriptions and usage patterns
+
 **Key Business Questions**
 
 Does frequent frequent customer service interaction increases churn probability
@@ -29,8 +32,8 @@ R**isk Segmentation**  Customers were categorized in to High Risk, Medium Risk &
 Decomposition Tree: Identifies Key churn drivers: International plan, customer service call, tenure, Charges.
 
 Scatter plot Visualizes;  Customer Risk by area code & Relationship between charges and service calls.
-**Key Insight**
 
+**Key Insight**
 Customer service interaction is a strong predictor of churn.
 A threshold exist at 3+ service calls, increasing churn risk.
 Pricing and service plans significantly influences retention
@@ -43,11 +46,17 @@ Review pricing Strategies for high charge customers
 Enhance value offering for international plan.
 
 **Tool Used**
+
 PowerBi
+
 Dax (Data Analysis Expressions)
+
 Data Visualization & dashboard design.
+
 **Author**
+
 Ikeme Promise Chizoba 
+
 Aspiring Data Analyst
 
 
