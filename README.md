@@ -53,10 +53,14 @@ Dax (Data Analysis Expressions)
 
 Data Visualization & dashboard design.
 
+<img width="616" height="343" alt="Key driver of Churn" src="https://github.com/user-attachments/assets/4746947d-9686-44e3-92fe-cb50fa7a767d" />
+<img width="625" height="370" alt="Churn Analysis" src="https://github.com/user-attachments/assets/a0fecdba-3ccf-4e1f-af4f-6208938a1f9a" />
+
 **Author**
 
-Ikeme Promise Chizoba 
+Ikeme Promise Chizoba
 
 Aspiring Data Analyst
+
 
 
